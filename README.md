@@ -4,7 +4,7 @@ Backend and data infrastructure engineer. I co-founded AWAM Studio, where I buil
 
 Open to remote full-time backend and data infrastructure roles.
 
-[Portfolio](https://prabhavbansal.com) · [LinkedIn](https://www.linkedin.com/in/prabhav-bansal) · [Email](mailto:prabhav.bansal.27@gmail.com)
+[Portfolio](https://prabhavbansal.com) · [LinkedIn](https://www.linkedin.com/in/prabhav-bansal) · [Email](mailto:prabhav.bansal.sde@gmail.com)
 
 ## Engineering experience
 
